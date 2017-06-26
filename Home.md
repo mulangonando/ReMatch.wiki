@@ -9,7 +9,7 @@ Used Curl Command:
 curl -d "Who is the wife of Barack Obama ? " http://localhost:8081
 ```
 
-The generated output:
+The generated JSON output which can be parsed to fetch required ontology URL:
 ```
 {"Relation 1": {"1": "http://dbpedia.org/ontology/partner",\
  "2": "http://dbpedia.org/ontology/spouse", \
