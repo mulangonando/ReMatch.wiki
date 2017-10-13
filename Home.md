@@ -6,7 +6,7 @@ Let us take an input question "Who is the wife of Barack Obama". If this questio
 
 Used Curl Command: 
 ```
-curl -d "Who is the wife of Barack Obama ? " http://localhost:8081
+curl -d "Who is the wife of Barack Obama? " http://localhost:8081
 ```
 
 The generated JSON output which can be parsed to fetch required ontology URL:
@@ -22,6 +22,10 @@ The generated JSON output which can be parsed to fetch required ontology URL:
  "9": "http://dbpedia.org/ontology/judge", \
 }}
 ```
-Number 1,2,3,4 ... so on denotes the ranking of the retrieved URL where number 1 holds the highest rank. Our tool is completeley independent and designed to help Question Answering system developers to reuse this tool for relation extraction and linking task. Any QA developer can access relation extraction and linking functionality of this tool using a simple CURL command. As present this CURL command is accessed in localhost, but will be up as Web Service. A component oriented QA development Framework [Qanary](https://github.com/WDAqua/Qanary) is already using our tool. We have advised them not to publish code until our paper is under revision in Semantics 2017. We will update this page again once decision on our paper is made. 
+Number 1,2,3,4 ... so on denotes the ranking of the retrieved URL where number 1 holds the highest rank. Our tool is completely independent and designed to help Question Answering system developers to reuse this tool for relation extraction and linking task. Any QA developer can access relation extraction and linking functionality of this tool using a simple CURL command. As present, this CURL command is accessed in localhost but will be up as Web Service. A component-oriented QA development Framework [Qanary](https://github.com/WDAqua/Qanary) is already using our tool.
 
+NOTE:
+Our tool can now be accessed with the following command: (For questions based on DBPedia Ontology)
+
+curl -d "<< YOUR QUESTION HERE >>" http://94.130.104.232:8081
 
