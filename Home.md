@@ -6,7 +6,7 @@ Let us take an input question "Who is the wife of Barack Obama". If this questio
 
 Used Curl Command: 
 ```
-curl -d "Who is the wife of Barack Obama? " http://localhost:8081
+curl -d "Who is the wife of Barack Obama? " http://localhost:8080
 ```
 
 The generated JSON output which can be parsed to fetch required ontology URL:
